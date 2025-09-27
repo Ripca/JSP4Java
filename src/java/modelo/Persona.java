@@ -1,26 +1,34 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
  */
 package modelo;
-import javax.swing.table.DefaultTableModel;
+
 /**
  *
  * @author VELA
  */
 abstract class Persona {
+    private int id;
     private String nombres,apellidos,direccion,telefono,fecha_nacimiento;
-    
 
-    public Persona() {
-    }
-
-    public Persona(String nombres, String apellidos, String direccion, String telefono, String fecha_nacimiento) {
+    public Persona(){}
+    public Persona(int id, String nombres, String apellidos, String direccion, String telefono, String fecha_nacimiento) {
+        this.id = id;
         this.nombres = nombres;
         this.apellidos = apellidos;
         this.direccion = direccion;
         this.telefono = telefono;
         this.fecha_nacimiento = fecha_nacimiento;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public String getNombres() {
@@ -62,10 +70,10 @@ abstract class Persona {
     public void setFecha_nacimiento(String fecha_nacimiento) {
         this.fecha_nacimiento = fecha_nacimiento;
     }
-   
-    protected void crear(){}
-    protected DefaultTableModel leer(){return null;}
-    protected void actualizar(){}
-    protected void borrar(){}
+  public int agregar(){return 0;}
+  public int modificar (){return 0;}
+  public int eliminar (){return 0;}
+  
+    
     
 }
